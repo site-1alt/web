@@ -1,0 +1,36 @@
+body {
+    background-color:cyan;
+}
+.btn1{
+width:100px;
+background-color:darkblue;
+color:white;
+padding:20px;
+margin:30px;
+}
+.heading{
+font-size:150px;
+font-weight:bold;
+color:white;
+}
+.unheading{
+font-size:150px;
+font-weight:bold;
+color:white;
+}
+.btn2{
+width:75px;
+background-color:darkblue;
+color:white;
+padding:50px;
+margin:70px;
+}
+.image{
+width:300px;
+height:auto;
+margin:15px auto 0;
+display:block;
+}
+body {
+    text-align: center;
+}
